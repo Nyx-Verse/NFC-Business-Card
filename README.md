@@ -41,4 +41,14 @@ The complete manufacturing BOM is provided in `bom.csv`.
 - KiCad – Schematic and PCB design.
 - JLCPCB Fabrication Toolkit – Manufacturing file generation.
 
+- ## Screenshots
+
+### PCB Layout
+<img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/77c658c2-2010-4abb-b86b-d1d377f456eb" />
+
+
+### Circuit Schematic
+<img width="1600" height="893" alt="image" src="https://github.com/user-attachments/assets/e6f46a3e-128b-4e85-815b-b030ac76597e" />
+
+
 
